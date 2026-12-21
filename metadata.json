@@ -1,0 +1,6 @@
+{
+  "name": "Mô Phỏng 3D JetBot AI Robot",
+  "description": "Mô phỏng 3D tương tác chân thực cho Waveshare JetBot AI với RPLiDAR 360°, camera CSI FPV, điều khiển động học vi sai, quét laser thời gian thực và trợ lý AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
